@@ -8,11 +8,14 @@
 
 
 
-![image-20260421222814009](D:\unity\github\unity6_learn_runner_game\README.assets\image-20260421222814009.png)
+![image-20260421222814009](./README.assets/image-20260421222814009.png)
+
+## TODO 
 
 
 
-- [ ] Procedural generation
+- [ ] Procedural generation[程序化生成]
+  - [ ] ![image-20260421235402653](./README.assets/inf_gen_platform.gif)
 
 
 

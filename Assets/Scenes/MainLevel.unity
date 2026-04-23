@@ -207,7 +207,7 @@ Transform:
   m_GameObject: {fileID: 1128881380}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 2, z: 40}
+  m_LocalPosition: {x: 0, y: 3, z: 40}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -225,7 +225,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac4e7963fe5de514cb25e625ecfc8857, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
-  enemyGamebody: {fileID: 985601593867085889, guid: 79704ca05b6efb84c9eed03dca810382, type: 3}
+  enemyGamebody:
+  - {fileID: 8802156055050762856, guid: e981681890c47b74084aa93ff1d291c6, type: 3}
+  - {fileID: 985601593867085889, guid: 79704ca05b6efb84c9eed03dca810382, type: 3}
+  - {fileID: 1658064287815894593, guid: 0ec9778c260a61f4da1c75c2aea41f99, type: 3}
+  obstacleParent: {fileID: 0}
+  spawnWidth: 4
   spawnIntervalSeconds: 3
   spawnOnStart: 1
 --- !u!1 &1214064213
@@ -671,7 +676,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1930036136}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -725,7 +730,7 @@ MonoBehaviour:
   plantform_chunk: {fileID: 7751483027393312175, guid: 4e83a0609d1391a4f8fecc23d78ad4b5, type: 3}
   chunk_parent: {fileID: 1930036137}
   initChunkCount: 12
-  moveSpeed: 5
+  moveSpeed: 10
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

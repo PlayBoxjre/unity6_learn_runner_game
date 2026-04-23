@@ -153,6 +153,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4138280238998046670}
+  - component: {fileID: 2937689099699309726}
   m_Layer: 0
   m_Name: Plantform
   m_TagString: Untagged
@@ -182,6 +183,23 @@ Transform:
   - {fileID: 5408921369023800738}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2937689099699309726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7751483027393312175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa4ddf841599a49488e0aef183a6639c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Chunk
+  fencePrefab: {fileID: 4264408062870055487, guid: 670c9776002d1cb4e899ecdc2e7573a3, type: 3}
+  lanes:
+  - -3
+  - 0
+  - 3
 --- !u!1001 &2384813628614447805
 PrefabInstance:
   m_ObjectHideFlags: 0

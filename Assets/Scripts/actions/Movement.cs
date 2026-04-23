@@ -17,6 +17,7 @@ public class Movement : MonoBehaviour
     {
        Vector3 position = rb.position;
        Vector3 moveDirection  = new Vector3(input.x, 0, input.y);
+        Mathf.Clamp()
         rb.MovePosition( position + moveDirection * (moveSpeed * Time.fixedDeltaTime));
     }
 

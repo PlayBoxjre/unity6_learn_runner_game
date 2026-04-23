@@ -207,7 +207,7 @@ Transform:
   m_GameObject: {fileID: 1128881380}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0, z: 0}
+  m_LocalPosition: {x: 0, y: 2, z: 40}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -225,7 +225,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac4e7963fe5de514cb25e625ecfc8857, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
-  enemyGamebody: {fileID: 3832968217998078810, guid: 8b5637cc232edd344b7259b4a877e83a, type: 3}
+  enemyGamebody: {fileID: 985601593867085889, guid: 79704ca05b6efb84c9eed03dca810382, type: 3}
+  spawnIntervalSeconds: 3
+  spawnOnStart: 1
 --- !u!1 &1214064213
 GameObject:
   m_ObjectHideFlags: 0

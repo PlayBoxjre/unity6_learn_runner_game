@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 5574650708212971447}
   - component: {fileID: 256235981765352731}
   - component: {fileID: 3111750715278440020}
-  - component: {fileID: 2083049871952283793}
   m_Layer: 0
   m_Name: Cube
   m_TagString: Untagged
@@ -91,27 +90,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!65 &2083049871952283793
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4907197980445755048}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 1, y: 1.1499076, z: 1}
-  m_Center: {x: 0, y: 0.074953824, z: 0}
 --- !u!1 &6338140291544259679
 GameObject:
   m_ObjectHideFlags: 0
@@ -154,6 +132,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4138280238998046670}
   - component: {fileID: 2937689099699309726}
+  - component: {fileID: 1952013068337493091}
   m_Layer: 0
   m_Name: Plantform
   m_TagString: Untagged
@@ -196,10 +175,35 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Chunk
   fencePrefab: {fileID: 4264408062870055487, guid: 670c9776002d1cb4e899ecdc2e7573a3, type: 3}
+  applePrefab: {fileID: 4129122977284698742, guid: b564b8835e9188947935bfed0d64d532, type: 3}
+  cionPrefab: {fileID: 9207190918564210495, guid: 74bc13e7aba57574bbf353984738f79a, type: 3}
   lanes:
   - -3
   - 0
   - 3
+  appleSpawnChance: 0.3
+  cionSpawnChance: 0.5
+--- !u!65 &1952013068337493091
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7751483027393312175}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 9.94988, y: 1.2141119, z: 10.256237}
+  m_Center: {x: 0.00000047683716, y: -0.4282239, z: -0.041154146}
 --- !u!1001 &2384813628614447805
 PrefabInstance:
   m_ObjectHideFlags: 0

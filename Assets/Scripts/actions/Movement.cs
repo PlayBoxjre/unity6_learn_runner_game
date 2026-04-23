@@ -5,6 +5,8 @@ using UnityEngine.InputSystem;
 public class Movement : MonoBehaviour
 {
     [SerializeField]private float moveSpeed = 5f;
+    [SerializeField] private float xClamp = 3f;
+    [SerializeField] private float zClamp = 2f;
     Vector2 input = Vector2.zero;
     Rigidbody rb;
 
@@ -17,8 +19,12 @@ public class Movement : MonoBehaviour
     {
        Vector3 position = rb.position;
        Vector3 moveDirection  = new Vector3(input.x, 0, input.y);
-        Mathf.Clamp()
-        rb.MovePosition( position + moveDirection * (moveSpeed * Time.fixedDeltaTime));
+        Vector3 newPostion = position + moveDirection * (moveSpeed * Time.fixedDeltaTime);
+
+        newPostion.x = Mathf.Clamp(newPostion.x, -xClamp, xClamp);
+        newPostion.z = Mathf.Clamp(newPostion.z, -zClamp, zClamp);
+
+        rb.MovePosition(newPostion);
     }
 
     public void Move(InputAction.CallbackContext context)
